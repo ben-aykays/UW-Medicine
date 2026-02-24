@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-uw-purple: #4B2E83;
+  --color-uw-gold: #FFC700;
+  --color-uw-metallic-gold: #85754D;
+  --color-uw-light-gray: #D9D9D9;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply text-slate-900 bg-white;
+  }
+
+  .theme-dark body {
+    @apply bg-slate-950 text-slate-100;
+    filter: grayscale(1);
+  }
+}
+
+.glass-panel {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-lg;
+}
+
+.btn-primary {
+  @apply bg-uw-purple text-white px-6 py-3 rounded-lg font-semibold transition-all hover:bg-uw-purple/90 active:scale-95 disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply bg-uw-gold text-uw-purple px-6 py-3 rounded-lg font-semibold transition-all hover:bg-uw-gold/90 active:scale-95;
+}
+
+.card-hover {
+  @apply transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-uw-purple/10;
+}
+
+.text-reveal {
+  @apply overflow-hidden;
+}
+
+.reveal-item {
+  @apply inline-block;
+}
+
+.section-title {
+  @apply font-serif text-4xl md:text-5xl font-bold text-slate-900 mb-6;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-uw-purple to-uw-metallic-gold;
+}

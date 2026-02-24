@@ -1,0 +1,7 @@
+{
+  "name": "UW Medicine Primary Care - South Lake Union",
+  "description": "Modern, responsive medical website for UW Medicine Primary Care at South Lake Union featuring appointment booking, service details, and an AI health assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
